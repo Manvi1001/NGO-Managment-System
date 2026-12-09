@@ -1,0 +1,13 @@
+
+# Database credentials
+db.php
+
+# Testing files
+check.php
+test_db.php
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
